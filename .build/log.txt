@@ -1,0 +1,2 @@
+Pass:
+Generated bundle file /home/user/projects/SAPMDKI18nL10n/.build/SAPMDKI18nL10n/.build/uploadBundle.zip

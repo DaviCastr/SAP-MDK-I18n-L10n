@@ -1,0 +1,8 @@
+{
+    "_Type": "Action.Type.ApplicationUpdate",
+    "ActionResult": {
+        "_Name": "AppUpdate"
+    },
+    "OnFailure": "/SAPMDKI18nL10n/Rules/Application/AppUpdateFailure.js",
+    "OnSuccess": "/SAPMDKI18nL10n/Rules/Application/AppUpdateSuccess.js"
+}
